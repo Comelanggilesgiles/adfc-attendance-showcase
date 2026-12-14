@@ -38,7 +38,7 @@ It does not need a cloud server, and face scanning works without an internet con
 |---|---|
 | ![Sign-in page](docs/screenshots/login.png) | ![Administrator dashboard](docs/screenshots/dashboard.png) |
 
-| Dark mode | More screenshots |
+| Dark mode |  |
 |---|---|
 | ![Dashboard in dark mode](docs/screenshots/dashboard-dark.png) | 
 ## Key features
