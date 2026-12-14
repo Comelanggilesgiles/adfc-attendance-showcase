@@ -40,8 +40,7 @@ It does not need a cloud server, and face scanning works without an internet con
 
 | Dark mode | More screenshots |
 |---|---|
-| ![Dashboard in dark mode](docs/screenshots/dashboard-dark.png) | _Placeholder: add a screenshot of the full-screen face scan here (`docs/screenshots/face-scan.png`)._ |
-
+| ![Dashboard in dark mode](docs/screenshots/dashboard-dark.png) | 
 ## Key features
 
 - **Face-recognition attendance.** Register a student's face once; after that, attendance takes one look at the camera.
