@@ -223,7 +223,7 @@ The guides below are included in the private code repository.
 ## Author
 
 Developed by [@Comelanggilesgiles](https://github.com/Comelanggilesgiles) for Asian Development Foundation College,
-Tacloban City.
+Tacloban City..
 
 ## License
 
